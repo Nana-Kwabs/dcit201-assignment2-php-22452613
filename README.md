@@ -1,6 +1,5 @@
 # dcit201-assignment2-php-22452613
 
-# DCIT 201 – Assignment 2: Object-Oriented Programming in PHP 8
 
 Name: Nana Kwabena Tenkorang Abrah Danquah
 Student ID: 22452613
@@ -38,7 +37,6 @@ Initial Average: 0
 Adding DCIT 201 (85.5): Added
 Adding DCIT 203 (76.0): Added
 Adding MATH 223 (62.0): Added
-
 Adding DCIT 205 (105.0 - >100): Rejected
 Adding DCIT 201 (90.0 - duplicate): Rejected
 Adding dcit 207 (70.0 - bad format): Rejected
